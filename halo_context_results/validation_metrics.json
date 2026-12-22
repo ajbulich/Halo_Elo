@@ -1,0 +1,8 @@
+{
+  "n_games": 2430,
+  "brier": 0.24162631085145803,
+  "logloss": 0.6762895889960271,
+  "fraction_loss_gain": 0.1878856437679967,
+  "fraction_positive_stats_loss_gain": 0.46524064171123,
+  "fraction_win_gain": 0.7772862874189899
+}

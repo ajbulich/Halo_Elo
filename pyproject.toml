@@ -1,0 +1,20 @@
+[project]
+name = "halo-rating"
+version = "0.1.0"
+description = "Bayesian Halo player rating model"
+requires-python = "==3.10.19"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.3.3",
+    "polars>=1.39.3",
+    "pyarrow>=25.0.1",
+    "pyro-ppl>=1.9.1",
+    "torch>=2.11.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+]

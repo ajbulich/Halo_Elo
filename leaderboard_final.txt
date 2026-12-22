@@ -1,0 +1,278 @@
+BAYESIAN HALO — CURRENT PLAYER LEADERBOARD
+==========================================
+
+Column guide:
+  Rating    = posterior mean of current persistent skill.
+  SD        = posterior uncertainty in current persistent skill.
+  Cons.     = Rating - 2 × SD (uncertainty-aware rating).
+  FormSD    = shrunk historical session-to-session form SD in rating points.
+  ΔRecent   = persistent skill change over the player's last up to 10 series.
+  P↑Recent  = posterior probability that ΔRecent > 0.
+  ΔCareer   = persistent skill change from the player's first fitted state.
+  P↑Career  = posterior probability that ΔCareer > 0.
+  Best mode = mode with the largest current mode-specialisation boost.
+  Mode+     = that mode's boost relative to the player's overall rating.
+  PBest     = posterior probability that this really is their best mode.
+  Style     = strongest relative style component; ↑ means relatively high, ↓ relatively low.
+
+NOTE: Form is iid between series in this model, so historical FormSD is a retrospective consistency metric. The most recent form state is NOT carried forward into the next series.
+
+Rank  Player           Rating    SD   Cons.  FormSD  ΔRecent  P↑Recent  ΔCareer  P↑Career  Best mode         Mode+  PBest  Style        Series  Games
+----  ---------------  ------  ----  ------  ------  -------  --------  -------  --------  ----------------  -----  -----  -----------  ------  -----
+   1  Barcode AK       1744.2   6.3  1731.6    18.5     -0.4       46%     -4.1       21%  Capture the Flag  +36.5    69%  Taken/life↑      39    140
+   2  wryceDOTexe      1724.2   8.0  1708.2    19.5     -2.0       23%     -8.0        9%  Neutral Bomb      +58.7   100%  Taken/life↑      18     72
+   3  Swayz            1716.9   7.0  1703.0    19.4     +0.1       53%     +1.0       57%  Neutral Bomb      +21.4    74%  Objective↓      173    720
+   4  BeastnnT1        1712.1   5.8  1700.5    18.5     -0.0       47%     +0.2       50%  Capture the Flag  +12.1    36%  Life↓            26     88
+   5  Scoobmeistr      1711.3  13.3  1684.7    18.7     -1.1       40%     -1.1       40%  Neutral Bomb      +18.4    74%  Taken/life↑       4     14
+   6  PIasmaT1         1697.3   6.7  1683.9    18.4     +0.1       54%     +7.3       87%  Capture the Flag  +14.4    41%  Assists↑        102    418
+   7  LolleySL         1695.5  10.3  1675.0    18.2     -1.1       44%     -1.1       44%  Oddball            +8.8    30%  Life↓            13     45
+   8  Momentuum        1676.8   6.4  1664.0    18.3     -0.1       50%     +0.1       51%  Oddball           +24.7    52%  Kills↑           93    346
+   9  Strafe Noble     1673.8  10.7  1652.3    18.2     -0.2       49%     -0.2       49%  Neutral Bomb      +13.2    65%  Taken/life↑       7     28
+  10  nChef            1671.5   7.8  1655.9    17.7     -0.0       48%    -16.9        2%  Strongholds       +15.4    53%  Assists↑        204    809
+  11  MF Benjy         1671.1   6.2  1658.8    18.6     -0.0       48%     -0.1       46%  Capture the Flag   +4.3    30%  Objective↓       12     45
+  12  Ninjestics       1663.6   6.8  1650.1    18.4    -20.6        0%    -19.8        0%  Strongholds       +14.5    53%  Assists↑         66    243
+  13  Cheez TV         1662.6   7.2  1648.1    18.0     -0.9       42%     -1.6       40%  Neutral Bomb      +32.4    97%  Objective↓       35    135
+  14  Krspey           1656.5   6.2  1644.1    18.0     -0.2       48%     -0.4       47%  Neutral Bomb      +40.2    97%  Objective↓       31    110
+  15  Seduce           1647.4  12.3  1622.8    18.9     -1.4       36%     -1.4       36%  Slayer             +4.7    21%  Objective↓        3     11
+  16  EXEPTION 1       1641.7   6.7  1628.2    17.8     -0.0       50%    +16.1       99%  Neutral Bomb      +19.0    91%  Taken/life↑      84    307
+  17  Dread Takedown   1640.6  18.7  1603.3    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +9.7    45%  Taken/life↑       1      5
+  18  ldonttttt        1638.6  10.9  1616.7    18.2     -0.0       49%     -0.0       49%  Neutral Bomb       +6.7    50%  Taken/life↑       3     12
+  19  Smedcy           1634.6   6.4  1621.7    18.5     +0.0       51%    +25.5      100%  Capture the Flag  +15.0    49%  Life↓           338   1269
+  20  Pipz             1633.9  15.9  1602.2    18.4     -0.0       48%     -0.0       48%  Oddball            +4.2    26%  Assists↓          2      6
+  21  Ryuu JS          1631.3   5.9  1619.6    18.5     -0.0       50%     -0.3       48%  Neutral Bomb      +12.3    67%  Assists↑         29    107
+  22  Lumi CRS         1630.0   8.3  1613.3    18.1     -0.2       41%     +3.9       69%  Capture the Flag  +13.5    59%  Kills↑          329   1313
+  23  Jerqen           1628.9   6.0  1616.9    18.3     -0.1       47%     +1.8       62%  King of the Hill  +10.2    38%  Assists↑        176    675
+  24  Notorious DS     1628.5  17.9  1592.6    18.5     +0.0       50%     +0.0        0%  Oddball            +0.5    14%  Taken/life↑       1      4
+  25  SweatyTie1163    1627.1  21.4  1584.3    18.5     +0.0       50%     +0.0        0%  Oddball            +4.8    25%  Taken/life↑       1      5
+  26  Never Dashboard  1621.1   7.7  1605.7    18.1     -0.1       47%    +10.2       91%  Neutral Bomb      +11.7    83%  Taken/life↑     390   1612
+  27  Reaver ANZ       1614.0   5.7  1602.7    18.2     -0.1       44%    +11.1       98%  Neutral Bomb      +25.0    98%  Taken/life↑     189    793
+  28  Captian Stupid   1611.4   7.6  1596.2    18.1     -0.0       51%    +18.3       99%  Neutral Bomb      +46.3    99%  Assists↑        349   1369
+  29  MIJEiam          1611.1   7.9  1595.3    18.9     +0.2       58%     -5.6       23%  Oddball           +21.1    68%  Objective↑      323   1230
+  30  Jjmbob           1611.0   8.8  1593.3    18.0     -4.8       20%     -4.3       27%  Neutral Bomb      +22.7    81%  Assists↑         16     53
+  31  spectre S2       1610.5   6.2  1598.1    18.2     -0.2       43%     -8.7        8%  Capture the Flag  +20.8    67%  Kills↑          214    813
+  32  xJC7809x         1610.3  13.8  1582.7    18.3     +0.1       52%     +0.1       52%  Oddball            +5.7    22%  Taken/life↑       3     12
+  33  xXSPARTANXx02    1608.9   9.0  1591.0    18.2     -0.1       49%    +10.9       89%  Neutral Bomb      +18.5    82%  Assists↑        409   1666
+  34  Fleabus          1608.2   7.0  1594.3    19.1     +0.4       58%    -15.4        1%  Slayer            +13.7    64%  Objective↓      189    807
+  35  q apoIlo p       1606.9   7.6  1591.7    18.3     -0.0       49%     +0.1       50%  Neutral Bomb      +39.4    94%  Objective↓      328   1290
+  36  Pxndorable       1605.8   4.3  1597.2    18.7     +0.1       53%     +2.3       76%  King of the Hill   +5.3    29%  Dmg/min↑         86    318
+  37  R1veted          1605.5   6.3  1593.0    18.2     -4.3       16%     -1.7       38%  Capture the Flag   +5.9    31%  Life↓            58    221
+  38  Omg I Respect U  1605.1   7.4  1590.4    18.8     +0.4       67%     +7.8       86%  Strongholds       +19.4    71%  Assists↑        405   1556
+  39  WxrLord SG       1602.7  21.1  1560.6    18.5     +0.0       50%     +0.0        0%  Capture the Flag  +23.9    62%  Taken/life↑       1      4
+  40  Onyx Torpid      1602.2  12.8  1576.6    18.4     -0.0       49%     -0.0       49%  Capture the Flag  +11.7    34%  Taken/life↑       4     12
+  41  David Gaz        1601.1   5.5  1590.0    18.0     +0.0       50%     -2.2       32%  King of the Hill  +12.2    31%  Life↓           117    450
+  42  Mqrine           1600.0  10.8  1578.4    18.4     -1.9       38%     -1.9       38%  Capture the Flag  +13.3    44%  Kills↑            8     23
+  43  Solocite         1599.8   4.7  1590.5    17.7     -0.0       48%     +0.0       51%  King of the Hill  +15.7    37%  Assists↑         30    109
+  44  cR AL3JO         1599.8   8.0  1583.9    18.2     -0.1       47%     -3.5       34%  Strongholds       +18.3    39%  Life↓           297   1096
+  45  Millsssyy        1599.5   7.3  1584.9    18.6     +0.1       54%     -8.6       11%  Capture the Flag  +15.4    39%  Kills↑          164    621
+  46  New ZeaIander    1598.4   8.1  1582.2    18.5     -0.9       28%    +13.8       96%  Strongholds       +12.0    43%  Life↓           234    928
+  47  StarWoIIf        1596.1   8.1  1580.0    18.6     +0.3       56%    +41.4      100%  Neutral Bomb      +40.3    95%  Taken/life↑     184    776
+  48  HoldenFPS        1593.7   9.2  1575.3    18.3     -0.6       42%     -0.6       42%  King of the Hill   +4.2    17%  Assists↑          2     26
+  49  Not Gom          1593.6   6.0  1581.6    18.5     -0.0       47%    -12.7        1%  Neutral Bomb      +66.6   100%  Objective↓      133    481
+  50  Enrama1336       1593.2   6.4  1580.3    17.8     -0.1       47%     -2.0       37%  Strongholds       +10.7    42%  Life↓           142    538
+  51  AshKetchem9539   1592.2  14.6  1562.9    18.8     -0.0       47%     -0.0       47%  Neutral Bomb      +18.0    69%  Objective↓        3      9
+  52  Huge Rangol      1589.6   7.2  1575.2    18.2     -0.1       47%     -3.9       30%  Neutral Bomb      +19.8    91%  Taken/life↑     298   1112
+  53  Fox Mason        1588.5   7.5  1573.6    18.3     +0.1       51%     -1.6       41%  Strongholds       +21.1    66%  Objective↑      410   1602
+  54  JNR TJ           1588.4  12.2  1563.9    18.2     -1.6       40%     -1.6       40%  Oddball            +2.0    21%  Life↓             3     14
+  55  kHaunted         1587.5   4.8  1577.9    17.4     -0.4       43%     -0.4       45%  Neutral Bomb      +57.4   100%  Taken/life↑      49    177
+  56  heheLunar        1586.0   8.2  1569.6    18.6     -0.3       42%     +8.5       86%  Neutral Bomb      +19.3    78%  Taken/life↑     433   1719
+  57  Northflex        1581.4  11.1  1559.3    18.2     +0.1       52%     +0.1       52%  Neutral Bomb      +87.2   100%  Kills↓            4     18
+  58  Savieer          1580.6  13.7  1553.3    18.4     +0.2       56%     +0.2       56%  Capture the Flag  +15.1    39%  Kills↑            3     12
+  59  Smxthe           1580.3   6.9  1566.4    19.3     -1.5       30%     -4.6       25%  King of the Hill   +9.6    56%  Dmg/min↑        137    541
+  60  Renzzorr         1579.0   6.2  1566.6    18.6     +0.2       52%    +10.7       97%  Neutral Bomb      +25.6    95%  Taken/life↑      92    347
+  61  KUSH SPARTAN1    1578.1   6.5  1565.1    17.8     +0.0       50%     -0.1       50%  King of the Hill  +15.1    34%  Life↓            16     65
+  62  Schlayygs        1577.1   4.4  1568.3    18.5     -0.3       40%     -0.9       35%  Capture the Flag  +18.6    64%  Kills↑           34    128
+  63  XplicitVib3z     1575.6   8.5  1558.6    18.0     +1.2       58%     +1.2       58%  Neutral Bomb      +28.0    91%  Taken/life↑      12     47
+  64  ITGAMINGWEEK     1571.0   6.4  1558.2    18.8     -0.1       45%    +30.5      100%  Neutral Bomb      +34.0   100%  Taken/life↑     258    977
+  65  Monza            1570.3   7.5  1555.3    18.2     -2.2       31%     -3.9       24%  Strongholds        +2.3    26%  Assists↑         12     67
+  66  NATUR4L TAL3NT   1567.6   7.8  1552.1    18.2     +0.0       51%    -19.0        0%  Neutral Bomb      +27.4    99%  Objective↓      114    428
+  67  ALTERD MM        1563.9   9.2  1545.4    18.6     +2.0       62%     +2.0       62%  Capture the Flag  +15.3    41%  Assists↑         10     38
+  68  CALLMEDADDY4211  1558.9   6.3  1546.4    18.3     -0.8       44%     -4.6       22%  Strongholds       +27.2    50%  Objective↑       59    223
+  69  iHearney         1558.2   8.0  1542.1    18.2     +0.1       51%     +4.6       71%  Neutral Bomb       +6.5    63%  Objective↓      187    738
+  70  Jimmybruhhh      1558.1   7.1  1543.9    18.1     +0.1       51%     +4.8       76%  Strongholds        +7.1    37%  Taken/life↑     109    398
+  71  AlarmingDeer76   1557.5   7.4  1542.7    18.6     +0.5       56%     +2.5       64%  Capture the Flag  +28.8    51%  Kills↑           55    205
+  72  Vipers Virulent  1557.0   5.3  1546.3    18.7     -2.8       18%     -5.4       13%  Capture the Flag   +9.7    42%  Kills↑           87    322
+  73  vRadiix          1557.0   7.2  1542.5    18.2     -0.5       47%     -0.8       44%  Neutral Bomb       +6.4    49%  Dmg/min↑         18     66
+  74  DoooooomzyV2     1555.0  13.5  1528.0    18.3     +0.0       52%     +0.0       52%  Strongholds        +6.0    32%  Objective↑        2      9
+  75  AgentStaLLion    1552.7   8.2  1536.3    18.1     -0.2       46%     +1.7       59%  Neutral Bomb      +24.9    99%  Taken/life↑     244   1016
+  76  Disdain Zzz      1552.6  65.6  1421.4    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +3.2    27%  Dmg/min↓          1      1
+  77  Peon5            1551.9   8.5  1534.8    18.0     -0.0       49%     -5.6       26%  Neutral Bomb      +21.8    88%  Kills↓          653   2628
+  78  w DeaNo w        1549.7  20.1  1509.6    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +7.0    36%  Assists↑          1      4
+  79  RankedIntern     1549.5  20.5  1508.4    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +22.4    71%  Assists↓          1      3
+  80  Menac1ng Me      1549.1   7.5  1534.1    18.3     -1.7       31%    -21.3        0%  Neutral Bomb       +9.0    61%  Dmg/min↑        293   1122
+  81  Armaduhhh        1549.0   9.6  1529.9    18.2     -7.7       12%     -7.7       12%  Neutral Bomb      +13.5    62%  Kills↓            8     32
+  82  LiquidPlazmid77  1548.4  16.2  1515.9    18.5     +0.0       50%     +0.0        0%  Capture the Flag  +10.1    45%  Kills↑            1      5
+  83  ii Shroom        1547.0   6.3  1534.5    18.1     -0.1       49%     -0.0       51%  King of the Hill   +6.0    25%  Assists↑         19     72
+  84  Lebchi           1546.3   5.1  1536.1    19.5     -0.1       49%     +8.1       96%  Neutral Bomb       +9.9    73%  Dmg/min↑         62    243
+  85  rRocketBoy       1546.0   7.8  1530.4    18.8     +0.7       61%     +0.7       61%  Neutral Bomb       +2.7    38%  Assists↑          9     31
+  86  ROCKET FEWELL    1545.9   8.0  1529.9    18.2     +1.0       62%     -0.3       48%  Oddball            +7.6    31%  Life↓           196    760
+  87  Doooooomzy       1544.3   6.1  1532.1    18.4     -0.3       44%     -0.3       44%  Neutral Bomb      +15.3    78%  Kills↓           16     51
+  88  chasings         1544.0   7.9  1528.1    17.7     +0.4       60%     +1.5       58%  Neutral Bomb      +32.2    99%  Taken/life↑     193    850
+  89  ChronicAUZ       1543.6   6.4  1530.7    19.1     +0.1       53%     -3.8       27%  Capture the Flag  +16.5    51%  Kills↑          248    932
+  90  claptrap032      1543.4  10.6  1522.3    18.1     -0.9       41%     -0.9       41%  Capture the Flag  +15.0    34%  Kills↑            4     16
+  91  coragmire        1543.0   9.6  1523.7    18.3     -0.1       47%     +1.2       56%  Capture the Flag  +18.0    68%  Taken/life↑     637   2519
+  92  Avalla Au52      1542.8   7.8  1527.3    18.5     +0.9       58%     -6.4       20%  Capture the Flag   +8.3    42%  Kills↑           63    241
+  93  Bandit NZ        1541.8   6.0  1529.8    17.6     +0.0       51%     -3.7       21%  Capture the Flag  +13.4    48%  Assists↑         26    103
+  94  KiWi DiPSTiC     1541.7   8.7  1524.3    18.1     +0.5       55%     -5.9       24%  Neutral Bomb       +6.8    44%  Dmg/min↑         75    282
+  95  Havoc Dog4782    1541.5   9.5  1522.4    18.4     -6.1       15%     -6.1       15%  Capture the Flag  +16.7    51%  Taken/life↑       9     32
+  96  Reflexeon KL     1540.9   6.4  1528.1    18.4     -0.6       43%     -1.6       38%  Capture the Flag   +4.9    32%  Dmg/min↓         27     98
+  97  Lochchan         1540.1  12.4  1515.3    18.3     +0.3       53%     +0.3       53%  Neutral Bomb      +72.3   100%  Life↑             3     13
+  98  HeftyGeoduck9    1537.7   7.2  1523.3    17.4     -0.2       45%     -0.0       50%  Oddball           +26.6    28%  Life↓           114    425
+  99  My Instincts     1536.7   7.7  1521.3    18.7     -7.9        7%     -7.9        8%  Capture the Flag   +7.9    40%  Life↓            15     52
+ 100  BiLLzii          1536.4   7.7  1521.0    17.7     -0.3       42%    -13.8        4%  Neutral Bomb      +12.9    78%  Objective↓      268   1094
+ 101  Cer3bral01       1534.9   8.8  1517.4    18.3     -3.2       29%     -9.3       11%  Neutral Bomb      +73.1   100%  Objective↓       28    105
+ 102  Chaos Automaton  1534.8   7.3  1520.1    18.1     +1.5       65%     +1.5       65%  Strongholds       +16.2    42%  Life↓             9     40
+ 103  Pandxhh          1533.2  16.2  1500.8    18.4     +0.0       50%     +0.0       50%  Capture the Flag   +6.9    33%  Objective↑        2      7
+ 104  gammal0rd        1532.4   8.5  1515.4    18.4     -4.8       13%    -18.0        2%  Strongholds        +3.9    32%  Taken/life↑     422   1671
+ 105  HUNTERRR9695     1532.0  13.9  1504.2    18.6     -0.1       47%     -0.1       47%  Neutral Bomb      +16.3    64%  Kills↓            3     11
+ 106  Yasko5249        1531.6   7.8  1516.0    18.2     -1.4       35%     +0.1       50%  King of the Hill  +11.1    28%  Life↓           179    677
+ 107  Frenchy PM       1529.5   8.0  1513.4    19.9     +0.1       56%    +20.8       99%  King of the Hill   +6.5    44%  Dmg/min↑        512   1989
+ 108  Ye Olde Mage     1528.5  11.3  1505.9    18.3     -0.0       49%     -0.0       49%  Capture the Flag  +14.6    58%  Kills↑            4     16
+ 109  Precursqr        1522.1   9.4  1503.2    18.2     +3.0       69%     +3.0       69%  Neutral Bomb      +31.5    89%  Assists↓          9     33
+ 110  RiseAgainstI     1522.0   7.3  1507.3    18.5     -0.0       50%     +8.7       89%  Oddball           +19.8    53%  Assists↓        344   1363
+ 111  iiEpik           1520.7   6.5  1507.8    17.7     -0.2       48%     -3.3       30%  Neutral Bomb      +67.3   100%  Taken/life↑      65    270
+ 112  velchron         1520.5   8.1  1504.3    17.9     -0.0       51%    +10.8       91%  Capture the Flag   +9.6    48%  Life↓           441   1739
+ 113  YouWiiin         1519.1  14.1  1490.8    18.5     +0.1       51%     +0.1       51%  Oddball            +7.9    35%  Objective↑        3     13
+ 114  Solaite          1519.0   7.3  1504.4    18.5     -0.2       44%    +10.6       92%  Neutral Bomb      +61.3   100%  Objective↓      175    687
+ 115  xCharmira        1518.1   7.8  1502.6    19.5     -0.1       44%    +75.0      100%  Neutral Bomb       +9.9    84%  Life↑           403   1493
+ 116  Mantis BOKA      1517.6  15.0  1487.7    18.3     +0.2       51%     +0.2       51%  Neutral Bomb       +5.4    50%  Assists↑          3     10
+ 117  F1ERCE ELEMENTS  1516.7  25.0  1466.6    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +16.7    67%  Life↑             1      3
+ 118  Ziegfried119     1516.7   7.4  1501.8    18.7     +0.2       58%     +9.8       91%  Strongholds        +8.7    54%  Taken/life↑     400   1536
+ 119  PiTBvII          1515.8  13.2  1489.4    18.4     -0.0       52%     -0.0       52%  Neutral Bomb      +26.5    82%  Assists↑          2      8
+ 120  GroundPound2114  1514.9   4.9  1505.1    18.4     -0.4       40%     -1.8       33%  King of the Hill   +2.6    17%  Taken/life↑      54    192
+ 121  SkiDaPow         1514.8   8.7  1497.4    17.9     +0.3       58%    -27.9        0%  Neutral Bomb      +22.2    78%  Taken/life↑     348   1386
+ 122  Zenith Redux     1513.2   8.5  1496.1    18.6     +0.0       50%     +0.0       50%  Capture the Flag  +22.0    45%  Objective↑        6     25
+ 123  xLEGIT JOEYx     1512.5   7.8  1497.0    18.1     -1.4       36%     -1.9       40%  Strongholds       +30.9    51%  Objective↑      235    972
+ 124  AdR Dingus       1512.2   8.1  1495.9    18.2     +1.2       62%     +1.2       62%  Neutral Bomb      +38.3    98%  Kills↓            8     31
+ 125  iM Bananasaurus  1512.1  25.5  1461.1    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +6.2    37%  Kills↑            1      3
+ 126  Gunda4194        1511.8  14.9  1482.0    18.3     +0.0       49%     +0.0       49%  Capture the Flag   +4.1    30%  Kills↑            2      6
+ 127  EpicWhale6750    1510.6   5.5  1499.6    18.1     +0.0       53%     +9.7       97%  King of the Hill   +8.6    48%  Dmg/min↑         99    381
+ 128  Sharpy Bo        1509.3   8.5  1492.2    18.7     +4.6       83%     +4.6       83%  Neutral Bomb      +54.4    99%  Life↑            10     38
+ 129  Duunked          1508.8   7.9  1492.9    18.9     -4.2       21%     -4.0       24%  King of the Hill   +2.2    18%  Dmg/min↑         18     64
+ 130  Activebult       1507.7   7.2  1493.3    19.8     +0.4       59%    +34.7      100%  Oddball           +19.9    45%  Assists↓        290   1122
+ 131  TREM0L0          1506.9   7.6  1491.7    18.5     -0.9       37%     +3.8       69%  Strongholds        +7.5    43%  Taken/life↑     156    602
+ 132  II Hayabusa      1505.5   6.6  1492.4    18.3     -0.4       39%     -0.3       48%  Capture the Flag  +20.0    57%  Kills↑           92    344
+ 133  tom166032        1503.3   6.9  1489.5    17.7     -1.0       36%     -8.1       11%  Oddball           +10.6    38%  Kills↑           78    298
+ 134  FBI NizZy        1503.3   8.5  1486.2    17.9     -1.2       35%    -13.7        5%  Neutral Bomb      +67.4   100%  Life↑           381   1493
+ 135  iJUMS            1502.3   6.2  1489.9    18.6     -1.4       34%     -8.3        6%  Neutral Bomb      +75.8   100%  Kills↓           58    250
+ 136  lemmegetuhhh212  1499.1  15.3  1468.5    23.8     +6.0       92%     +6.0       92%  Neutral Bomb       +2.3    44%  Dmg/min↓          3     13
+ 137  Polqi            1497.0   7.3  1482.4    18.3     -1.5       25%     +4.3       73%  Neutral Bomb      +27.4   100%  Life↑           198    769
+ 138  OmikroN          1496.4   8.7  1479.1    19.4     -6.5       15%     -6.5       15%  Neutral Bomb      +42.9    99%  Kills↓           11     48
+ 139  Rallency         1495.9   8.2  1479.4    18.9     +0.4       56%     +0.4       56%  Neutral Bomb       +6.2    45%  Dmg/min↑          8     27
+ 140  harpeggio        1494.3   7.6  1479.1    18.4     -0.2       45%    +11.8       94%  Strongholds       +12.1    48%  Objective↑      273   1101
+ 141  Elementz974099   1491.8  13.2  1465.5    18.4     +2.1       62%     +2.1       62%  Neutral Bomb      +28.7    85%  Taken/life↓       4     15
+ 142  Imsupersonic521  1489.5   7.9  1473.8    18.7     +0.0       49%    +19.3       99%  Strongholds        +5.5    34%  Assists↓        229    885
+ 143  ItsMeViruss      1488.5   8.0  1472.5    18.9     +0.3       53%    -30.7        0%  Oddball            +5.8    31%  Kills↑          135    490
+ 144  iSydneyzz        1487.8   7.8  1472.1    18.1     -0.2       45%    -13.9        4%  Neutral Bomb      +29.7    88%  Assists↓        273   1020
+ 145  Harag1           1487.4   7.3  1472.8    18.6     -0.2       43%    +34.6      100%  Oddball            +6.8    45%  Assists↓        312   1198
+ 146  jugipaws         1487.3   8.0  1471.2    18.4     -2.5       28%    +19.2       99%  Neutral Bomb      +63.2   100%  Kills↓          261   1020
+ 147  Sealteam CQB     1485.4   7.9  1469.6    18.5     -2.3       30%    -14.5        3%  Neutral Bomb      +35.9    90%  Dmg/min↑        204    747
+ 148  DanceJuice       1485.0   4.7  1475.6    18.8     +0.0       51%     +0.5       59%  Neutral Bomb      +34.1    95%  Life↑            27    105
+ 149  dreekzzzz        1481.7   8.4  1464.9    18.5     +0.3       58%     +5.6       75%  Oddball           +12.6    49%  Taken/life↓     454   1777
+ 150  Acious           1479.7  15.2  1449.3    18.4     -0.0       50%     -0.0       50%  Neutral Bomb      +50.1    97%  Objective↓        2      6
+ 151  Bamb1666         1479.4   6.0  1467.4    18.6     +0.4       57%     -3.6       26%  Strongholds        +8.8    43%  Taken/life↓     112    398
+ 152  Casparov         1478.5  11.2  1456.1    18.8     -2.5       35%     -2.5       35%  Strongholds        +5.2    33%  Objective↑        5     18
+ 153  Silent Tobey     1477.0  10.4  1456.3    19.1     +0.3       57%     +0.3       57%  Neutral Bomb      +77.0   100%  Objective↓        4     16
+ 154  Jonnys GAT       1477.0   7.9  1461.3    19.1     -3.1       19%    -30.8        0%  Neutral Bomb      +56.9   100%  Objective↓      292   1114
+ 155  Elusivz          1476.3   7.7  1460.8    17.5     +0.7       56%     +0.8       56%  Neutral Bomb      +22.1    83%  Assists↓         15     57
+ 156  Bacon Bomber392  1476.3  25.3  1425.7    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +8.1    51%  Dmg/min↓          1      3
+ 157  NTS999           1476.1  11.0  1454.2    19.1     -1.0       44%     -1.0       44%  Slayer             +3.9    19%  Assists↓          6     20
+ 158  IENJOYAENL       1475.1   8.0  1459.1    18.0     -0.2       45%    -35.1        0%  Oddball            +9.6    40%  Life↓           290   1103
+ 159  Dropout1353      1473.0  23.2  1426.5    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +3.8    42%  Objective↓        1      3
+ 160  feesobat         1472.8   7.8  1457.2    18.6     -0.3       43%     +4.9       72%  Neutral Bomb      +24.3   100%  Life↑           168    682
+ 161  macdreekz        1471.6   5.5  1460.6    17.2     +0.5       59%     +0.5       57%  Oddball           +13.8    39%  Objective↑       26    100
+ 162  SNORLAX DFS 32   1471.4  22.4  1426.6    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +8.2    53%  Life↑             1      5
+ 163  The DumDum       1470.6   7.1  1456.5    18.4    -11.3        2%    -12.5        3%  Neutral Bomb      +38.0   100%  Life↑            81    309
+ 164  Its Bagzii       1470.4  21.7  1427.0    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +4.1    29%  Assists↑          1      4
+ 165  soundmanD        1469.8   8.4  1452.9    18.2     +0.2       57%    -20.0        1%  Oddball            +9.9    38%  Objective↑      365   1428
+ 166  CoralAbyss35251  1468.5   8.4  1451.7    18.3     -0.0       49%     -0.0       49%  Neutral Bomb      +16.3    68%  Life↑             6     20
+ 167  Sunn Of Nothing  1467.9   7.7  1452.5    18.6     -2.2       34%     +2.6       64%  King of the Hill  +10.1    40%  Taken/life↓      34    124
+ 168  TPG Driift       1467.6   7.3  1453.0    19.4     +0.7       65%    +77.7      100%  Neutral Bomb      +28.3    98%  Life↑           439   1661
+ 169  Sub FreQ Kronos  1467.2   7.6  1452.0    19.5     -2.0       26%    -11.7        4%  Slayer             +4.5    32%  Taken/life↓      39    149
+ 170  Nate MarleyG     1464.8   5.8  1453.3    17.3     -0.2       43%    -11.1        2%  Strongholds        +4.6    35%  Taken/life↑      89    321
+ 171  Lucosus          1463.3   8.0  1447.4    19.8     -0.2       47%     -0.2       47%  Neutral Bomb      +30.2    96%  Objective↓        9     37
+ 172  Ni Mip           1462.8   6.7  1449.4    18.4     -1.0       36%     +4.3       79%  Neutral Bomb      +27.5    93%  Kills↓           27    106
+ 173  Scoobaseth       1459.4   7.1  1445.3    18.0     -1.5       30%    -11.0        5%  Neutral Bomb       +6.2    54%  Taken/life↓      75    284
+ 174  Noxiious I       1459.2   7.3  1444.6    18.5     -1.0       37%     -7.6       15%  Capture the Flag   +6.7    35%  Taken/life↓     211    823
+ 175  Wu1VeN           1458.6  10.4  1437.8    18.0     -0.4       45%     -0.4       45%  Neutral Bomb      +32.1    94%  Kills↓            4     16
+ 176  Maverick MKR     1458.6   5.3  1448.0    18.0     -0.1       49%     -3.9       21%  Neutral Bomb      +28.6    74%  Assists↓         95    350
+ 177  xXJC7809v6Xx     1455.9  23.8  1408.3    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +1.7    42%  Dmg/life↑         1      3
+ 178  MW Deski         1455.6   5.6  1444.4    17.8     +0.1       50%     +0.1       51%  Neutral Bomb       +6.6    64%  Kills↓           94    365
+ 179  RagingMinty      1454.3   7.5  1439.3    18.0     +0.0       50%    -16.9        2%  Neutral Bomb      +19.1    77%  Life↑           172    709
+ 180  t2t2t2t2t2t2t2   1452.7  16.0  1420.8    18.3     +0.0       50%     +0.0       50%  Neutral Bomb      +19.9    70%  Objective↓        2      6
+ 181  Inexpensive      1452.2  22.5  1407.3    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +12.6    58%  Life↑             1      3
+ 182  Aussie Reaperr   1447.5  10.5  1426.4    19.3     +0.2       58%     +0.2       58%  Neutral Bomb      +14.1    62%  Taken/life↓       4     17
+ 183  Dazmybagbaby     1444.9  19.0  1406.8    18.5     +0.0       50%     +0.0        0%  Oddball            +3.6    20%  Taken/life↑       1      4
+ 184  OOMPALOOMPA3668  1442.9   9.1  1424.6    18.4     +0.4       56%     +0.4       56%  Neutral Bomb      +41.8    98%  Dmg/min↑          5     20
+ 185  Ohhh Mitchy      1442.2   8.8  1424.5    18.1     -0.4       43%     -0.4       43%  Neutral Bomb      +50.6    98%  Life↑            10     33
+ 186  theycmebaggn     1440.7   4.5  1431.7    18.6     -0.0       49%     -0.2       47%  Neutral Bomb      +23.5    93%  Objective↓       59    219
+ 187  Stivz89          1440.2  11.8  1416.6    18.6     -1.5       35%     -1.5       35%  Neutral Bomb      +10.5    55%  Taken/life↓       4     14
+ 188  SiAsami          1439.2   9.1  1421.0    18.7     -0.1       47%    +27.6      100%  Oddball           +13.5    42%  Taken/life↓     618   2409
+ 189  Computurtle      1436.9   7.5  1421.8    17.9     -4.7       21%     -8.3       12%  Strongholds       +23.1    45%  Objective↑       68    259
+ 190  Spazzen          1434.3   7.5  1419.3    18.1     +0.1       55%     -6.1       21%  Oddball           +13.5    42%  Taken/life↓     221    892
+ 191  Goldy Guns       1434.0   8.5  1417.0    18.6     -0.2       47%    -15.1        4%  Neutral Bomb      +19.6    94%  Dmg/min↑        124    468
+ 192  ZaaP Is Trash    1432.0   9.9  1412.1    18.3     +1.4       61%     +1.4       61%  Neutral Bomb      +52.1    95%  Life↑             7     23
+ 193  Vialse           1429.4  19.9  1389.5    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +14.6    62%  Assists↓          1      5
+ 194  JoMos Lawny      1425.3   5.9  1413.6    18.4     -0.6       36%     -7.3       10%  Neutral Bomb       +3.8    44%  Kills↑          159    611
+ 195  GeoStooge        1422.3   7.4  1407.5    18.1     -0.1       49%     -1.5       41%  Neutral Bomb      +31.2    99%  Life↑           180    699
+ 196  SnT Tweak        1422.1  12.9  1396.3    18.2     +0.8       54%     +0.8       54%  Strongholds        +4.8    32%  Assists↑          3     12
+ 197  jc7809           1421.9   7.0  1407.9    18.1     +2.4       78%     +6.1       83%  King of the Hill  +11.3    40%  Taken/life↓      59    219
+ 198  fistcats69420    1421.5   8.4  1404.7    18.8     +0.1       55%     +3.9       68%  Strongholds       +17.5    57%  Objective↑      299   1093
+ 199  TPG Hurricane    1419.4  12.4  1394.6    18.5     +0.0       52%     +0.0       52%  Strongholds        +6.9    34%  Objective↑        4     15
+ 200  mikeYIPPYKIAY    1418.2   4.8  1408.6    18.3     +0.3       53%     +0.4       54%  Oddball           +32.5    46%  Objective↑       62    242
+ 201  CobraVenom86     1417.6   8.5  1400.7    18.4     +0.3       53%    -10.7       11%  Neutral Bomb      +16.0    81%  Life↑           315   1203
+ 202  I stym I         1417.0  14.0  1389.1    18.4     -0.0       49%     -0.0       49%  Neutral Bomb      +58.8    98%  Life↑             2      8
+ 203  Tanzzii          1416.8   9.0  1398.8    17.9     +0.3       53%     +0.3       53%  Oddball            +8.5    30%  Taken/life↓       8     30
+ 204  AngaMan          1415.4   8.2  1399.1    18.1     +0.0       50%    -27.6        0%  Strongholds       +20.8    63%  Objective↑      152    580
+ 205  XXAXIOUXX        1411.9  34.7  1342.5    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +1.8    42%  Life↑             1      1
+ 206  joshde85         1411.3   8.2  1395.0    18.4     +0.1       52%    -13.4        5%  Slayer             +5.2    34%  Taken/life↓     223    867
+ 207  Locuust          1410.5  19.7  1371.1    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +42.0    94%  Life↑             1      4
+ 208  II Jai OO6       1409.5  19.0  1371.5    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +34.7    85%  Kills↓            1      4
+ 209  IzikyWaziki4136  1407.9  14.3  1379.3    18.9     -0.0       50%     -0.0       50%  Neutral Bomb      +43.0    96%  Taken/life↓       2      8
+ 210  ChillerHibbs074  1406.4   8.9  1388.7    19.2     +0.2       51%     +0.2       51%  Neutral Bomb      +26.4    84%  Life↑            11     40
+ 211  BenWoodbGood     1404.1   5.7  1392.8    18.5     -0.2       44%    -15.6        0%  Neutral Bomb      +15.6    83%  Kills↓          146    556
+ 212  DragonWarriorAU  1402.7   7.9  1386.9    18.3     +0.1       54%    +18.7       99%  Capture the Flag   +2.7    25%  Taken/life↓     591   2281
+ 213  ChumpHan         1402.2   9.3  1383.7    18.9     -1.1       43%     -1.1       43%  Strongholds       +14.4    52%  Dmg/min↓         11     37
+ 214  Meta IV          1401.9   6.4  1389.2    19.2     +2.0       78%     +2.1       78%  Strongholds       +34.1    59%  Objective↑       15     60
+ 215  Johnny TopGun    1399.9   4.9  1390.1    18.9     +0.1       53%     -0.5       43%  Capture the Flag  +18.2    63%  Kills↑           31    119
+ 216  biggiepete       1398.3   7.4  1383.6    18.1     -0.1       48%     -0.1       48%  Neutral Bomb      +56.6   100%  Dmg/life↑        11     41
+ 217  Cattaz           1394.3  14.6  1365.2    18.3     +0.2       54%     +0.2       54%  Neutral Bomb      +17.0    65%  Objective↓        3      8
+ 218  DUUBZE           1393.9   7.4  1379.1    17.8     +1.2       61%     +2.9       68%  Oddball            +7.9    34%  Assists↓         26     99
+ 219  BlueBallSupreme  1393.0   8.1  1376.8    18.4     +0.2       55%     +0.2       55%  Slayer             +5.0    27%  Kills↑            6     22
+ 220  delusionyst      1392.7   6.1  1380.4    19.0     -1.0       29%     -0.3       48%  Capture the Flag   +7.9    43%  Taken/life↓      50    180
+ 221  Tha Peg          1392.4  10.2  1371.9    21.5     +0.3       54%     +0.3       54%  Capture the Flag  +23.2    47%  Objective↑        5     20
+ 222  xArsenaxl        1391.8  16.7  1358.5    18.4     -0.0       49%     -0.0       49%  Neutral Bomb      +56.7    98%  Life↑             2      7
+ 223  MediicineMan     1391.7  15.6  1360.5    18.4     +0.2       53%     +0.2       53%  Neutral Bomb      +26.0    82%  Life↑             2      8
+ 224  SpekTruman       1389.8  11.2  1367.4    21.1     -1.9       40%     -1.9       40%  Neutral Bomb      +66.7   100%  Life↑             8     28
+ 225  xpeealidocious   1389.2   7.4  1374.4    18.2     -0.2       47%    +11.8       95%  Neutral Bomb      +30.1    96%  Assists↓        153    597
+ 226  NastyaTszyu      1381.9   8.1  1365.6    18.0     -3.5       26%     -9.6       10%  Strongholds       +21.0    61%  Taken/life↓      44    176
+ 227  Straffas2583     1381.0  17.3  1346.4    18.5     +0.0       50%     +0.0        0%  Strongholds        +4.4    28%  Dmg/min↓          1      4
+ 228  Donut ZDT        1374.5  20.4  1333.6    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +36.2    86%  Life↑             1      3
+ 229  Drag0nPrince     1372.5   8.3  1355.9    19.3     +0.3       57%    +12.7       94%  Capture the Flag  +32.7    49%  Kills↑          191    741
+ 230  dashdash12672    1372.3  19.9  1332.5    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +34.3    88%  Dmg/life↑         1      3
+ 231  MaudyJ           1370.9  22.1  1326.7    18.5     +0.0       50%     +0.0        0%  Strongholds        +3.9    26%  Life↑             1      5
+ 232  suk it254        1368.7  18.7  1331.2    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +5.9    30%  Taken/life↓       1      5
+ 233  CobaltDragonAU   1366.5  14.0  1338.5    18.4     +0.0       54%     +0.0       54%  Slayer             +2.5    16%  Taken/life↓       3     10
+ 234  Caffeinated2164  1366.3  12.1  1342.2    18.4     -4.8       25%     -4.8       25%  Strongholds        +4.1    28%  Taken/life↓       4     18
+ 235  Murf 9           1363.4   8.4  1346.6    19.7     -1.2       42%     -1.0       43%  Strongholds       +20.5    39%  Objective↑       14     50
+ 236  Catzune          1361.7  17.2  1327.3    18.5     +0.2       55%     +0.2       55%  Neutral Bomb      +75.0    99%  Life↑             2      7
+ 237  sick9100         1359.5   9.1  1341.2    18.2     -2.9       26%     -2.9       26%  Neutral Bomb      +22.5    70%  Life↑             9     34
+ 238  TurtleNeckIt     1356.7   7.4  1342.0    18.6     -5.0       12%    -12.0        5%  Neutral Bomb      +45.8   100%  Life↑            66    257
+ 239  darcitrus        1352.6  15.9  1320.9    18.3     -0.0       50%     -0.0       50%  Neutral Bomb      +99.7   100%  Life↑             3      8
+ 240  Jasssi 1         1351.1  16.3  1318.5    18.5     +0.0       50%     +0.0        0%  Strongholds        +2.3    24%  Taken/life↓       1      6
+ 241  Juicybra         1349.9  21.3  1307.2    18.5     +0.0       50%     +0.0        0%  Capture the Flag  +13.6    49%  Kills↑            1      4
+ 242  Joltnite         1347.1  23.2  1300.8    18.5     +0.0       50%     +0.0        0%  Neutral Bomb       +3.2    44%  Dmg/life↑         1      3
+ 243  OMERTA AUS       1347.1  18.5  1310.1    18.5     +0.0       50%     +0.0        0%  Strongholds        +5.0    28%  Dmg/min↓          1      5
+ 244  Jvst Roddy       1346.4  11.0  1324.5    19.2     +0.2       56%     +0.2       56%  Strongholds       +10.9    37%  Objective↑        4     14
+ 245  VERRDANT         1342.1  15.6  1310.9    18.4     +0.0       51%     +0.0       51%  Neutral Bomb       +9.4    54%  Dmg/life↑         2      8
+ 246  Kumetus          1333.6  29.8  1273.9    18.5     +0.0       50%     +0.0        0%  Neutral Bomb      +38.6    88%  Taken/life↓       1      3
+ 247  CheckBec91       1326.6   8.4  1309.8    17.9     +1.9       62%     +1.9       62%  Oddball           +15.5    34%  Assists↓         12     41
+ 248  IWallFlowerI     1326.4  12.6  1301.2    18.4     +0.1       52%     +0.1       52%  Capture the Flag  +25.1    57%  Dmg/min↓          3     11
+ 249  Slootac          1325.7  17.2  1291.4    18.4     -0.3       44%     -0.3       44%  Slayer             +3.2    17%  Assists↓          2      6
+ 250  BrotherBENZZY    1312.9  14.7  1283.5    18.5     +0.0       51%     +0.0       51%  Strongholds       +12.8    48%  Objective↑        3      9
+ 251  Ziggo8774        1304.1   7.8  1288.6    18.6     +0.1       54%     +0.1       54%  Neutral Bomb      +57.2    99%  Taken/life↓       9     32
+ 252  GodOfZero1634    1290.0  24.4  1241.1    18.5     +0.0       50%     +0.0        0%  Capture the Flag   +8.4    38%  Dmg/life↑         1      3
+ 253  EV4N 0NE         1289.0   9.7  1269.7    18.2     -0.0       49%     -0.0       49%  Slayer             +6.4    27%  Taken/life↓       5     17
+ 254  MR technokid X1  1249.8  18.1  1213.6    18.4     -0.0       47%     -0.0       47%  Capture the Flag   +8.2    34%  Dmg/min↓          2      7
+ 255  Orphen1269       1240.1  16.8  1206.6    18.4     -0.0       49%     -0.0       49%  Neutral Bomb      +17.1    56%  Taken/life↓       2      7
+ 256  SwayLoOCE        1216.0  14.6  1186.8    18.3     +0.1       52%     +0.1       52%  Capture the Flag  +10.3    35%  Taken/life↓       4     12
+ 257  Parabellum8157   1136.1  10.1  1115.9    18.3     +0.8       58%     +0.8       58%  Neutral Bomb      +80.6    92%  Taken/life↓      10     30

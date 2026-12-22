@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+*.h5
+*.hdf5
+*.fits
+*.parquet
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Experiment tracking
+wandb/
+runs/
+
+# Editor
+.vscode/
+# Raw leaderboard datasets
+leaderboard-production-export/
+leaderboard-1238795949266964560/
+leaderboard-anz-2026-08-27/
+
+# Python environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
